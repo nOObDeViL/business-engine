@@ -348,3 +348,4 @@ Zero-install, browser-based creator tools running client-side with 100% data pri
 | **Developer Asset Suite #343** | Client-Side Utility | [Launch Tool](https://nOObDeViL.github.io/business-engine/tools/tool-suite-module-343/index.html) | `$0.99` |
 | **Developer Asset Suite #344** | Client-Side Utility | [Launch Tool](https://nOObDeViL.github.io/business-engine/tools/tool-suite-module-344/index.html) | `$0.99` |
 | **Developer Asset Suite #345** | Client-Side Utility | [Launch Tool](https://nOObDeViL.github.io/business-engine/tools/tool-suite-module-345/index.html) | `$0.99` |
+| **Developer Asset Suite #346** | Client-Side Utility | [Launch Tool](https://nOObDeViL.github.io/business-engine/tools/tool-suite-module-346/index.html) | `$0.99` |
